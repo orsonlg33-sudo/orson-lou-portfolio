@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Orson Lou | Process Optimisation & Data Science',
-  description: 'Orson Alejandro Lou Garza — Industrial Engineering student specialising in process optimisation and data science. Turning operational data into business cases for change.',
+  title: 'Orson Lou | AI & Machine Learning',
+  description: 'Orson Alejandro Lou Garza. MSc Artificial Intelligence & Data Science (University of Hull) and BSc Industrial Engineering (Tecnológico de Monterrey). Open to relocate for AI roles.',
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },

@@ -22,10 +22,10 @@ export default function Page() {
             </nav>
           </div>
           <header className="hero">
-            <p className="anno">Process optimisation · Data science</p>
+            <p className="anno">AI engineering · Machine learning</p>
             <h1><span>{profile.firstNames}</span><span className="alt">{profile.lastNames}</span></h1>
             <div className="dimension" aria-hidden="true">
-              <span className="anno">UK</span><span className="bar"><i /></span><span className="anno">Jan 2027</span>
+              <span className="anno">Monterrey</span><span className="bar"><i /></span><span className="anno">Open to relocate</span>
             </div>
             <p className="tagline">{profile.tagline}</p>
             <p className="lede">{profile.lede}</p>
